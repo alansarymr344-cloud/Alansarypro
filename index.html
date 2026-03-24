@@ -1,0 +1,1198 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="ALansaryPro — modern ALansary company website (EN/AR, RTL/LTR, Dark/Light)." />
+    <title>AL-ansaryPro | ALansary Solutions</title>
+
+    <!-- Bootstrap (LTR/RTL is swapped dynamically in script.js) -->
+    <link id="bootstrapCss" rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+    <!-- Arabic font (used when dir="rtl") -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet" />
+      <link rel="shortcut icon" href="assets/img/Gemini_Generated_Image_3c27tz3c27tz3c27.png" type="image/x-icon">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky / premium navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark nav-glass fixed-top border-bottom border-white border-opacity-10"
+      data-scrollspy-nav>
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home"
+          aria-label="ALansaryPro">
+          <span
+            class="brand-mark d-inline-flex align-items-center justify-content-center">
+            <!-- Inline SVG icon (works even if icon CDN fails) -->
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor"
+              aria-hidden="true">
+              <path
+                d="M9.405.05a.5.5 0 0 1 .497.45l.078.78a6.97 6.97 0 0 1 1.35.78l.72-.33a.5.5 0 0 1 .63.22l.75 1.3a.5.5 0 0 1-.12.64l-.64.5c.06.45.06.92 0 1.38l.64.5a.5.5 0 0 1 .12.64l-.75 1.3a.5.5 0 0 1-.63.22l-.72-.33a6.97 6.97 0 0 1-1.35.78l-.078.78a.5.5 0 0 1-.497.45H7.095a.5.5 0 0 1-.497-.45l-.078-.78a6.97 6.97 0 0 1-1.35-.78l-.72.33a.5.5 0 0 1-.63-.22l-.75-1.3a.5.5 0 0 1 .12-.64l.64-.5a5.9 5.9 0 0 1 0-1.38l-.64-.5a.5.5 0 0 1-.12-.64l.75-1.3a.5.5 0 0 1 .63-.22l.72.33a6.97 6.97 0 0 1 1.35-.78l.078-.78A.5.5 0 0 1 7.095.05zM8 5.5A2.5 2.5 0 1 0 8 10.5 2.5 2.5 0 0 0 8 5.5z" />
+            </svg>
+          </span>
+          <span class="fw-semibold">AL-ansary<span
+              class="text-accent">Pro</span></span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto me-3 mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html#home"
+                data-i18n="nav.home">Home</a></li>
+
+            <!-- Company dropdown (nested pages) -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                data-i18n="nav.company">
+                Company
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                <li><a class="dropdown-item" href="pages/about/index.html"
+                    data-i18n="nav.overview">Overview</a></li>
+                <li><a class="dropdown-item" href="pages/about/history.html"
+                    data-i18n="nav.history">History</a></li>
+                <li><a class="dropdown-item" href="pages/about/team.html"
+                    data-i18n="nav.team">Team</a></li>
+              </ul>
+            </li>
+
+            <!-- Services dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                data-i18n="nav.services">
+                Services
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                <li><a class="dropdown-item" href="pages/services/index.html"
+                    data-i18n="nav.allServices">All Services</a></li>
+                <li><a class="dropdown-item"
+                    href="pages/services/engineering.html"
+                    data-i18n="services.s1.title">ALansary
+                    Engineering</a></li>
+                <li><a class="dropdown-item"
+                    href="pages/services/maintenance.html"
+                    data-i18n="services.s2.title">Maintenance</a></li>
+                <li><a class="dropdown-item" href="pages/services/safety.html"
+                    data-i18n="services.s5.title">Safety</a></li>
+              </ul>
+            </li>
+
+            <!-- Projects dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                data-i18n="nav.projects">
+                Projects
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                <li><a class="dropdown-item" href="pages/projects/index.html"
+                    data-i18n="nav.projects">Projects</a></li>
+                <li><a class="dropdown-item"
+                    href="pages/projects/case-study-1.html"
+                    data-i18n="nav.caseStudies">Case Studies</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item"><a class="nav-link"
+                href="pages/news/index.html" data-i18n="nav.news">News</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                data-i18n="nav.media">
+                Media
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+                <li><a class="dropdown-item" href="pages/media/videos.html"
+                    data-i18n="nav.videos">Videos</a></li>
+                <li><a class="dropdown-item" href="pages/gallery/index.html"
+                    data-i18n="nav.gallery">Gallery</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link"
+                href="pages/products/index.html"
+                data-i18n="nav.products">Products</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="pages/careers/index.html"
+                data-i18n="nav.careers">Careers</a></li>
+            <li class="nav-item"><a class="nav-link"
+                href="pages/contact/index.html"
+                data-i18n="nav.contact">Contact</a></li>
+          </ul>
+
+          <!-- Language + Theme controls -->
+          <div class="d-flex align-items-center gap-2">
+            <!-- Language switch (important: uses JS to swap Bootstrap RTL/LTR and all text) -->
+            <button id="langBtn" class="btn btn-sm btn-outline-light btn-soft"
+              type="button" aria-label="Switch language">
+              <span class="d-inline-flex align-items-center gap-2">
+                <i class="bi bi-translate"></i>
+                <span id="langBtnText">AR</span>
+              </span>
+            </button>
+
+            <!-- Theme toggle -->
+            <button id="themeBtn" class="btn btn-sm btn-outline-light btn-soft"
+              type="button" aria-label="Toggle dark mode">
+              <span class="d-inline-flex align-items-center gap-2">
+                <i id="themeIcon" class="bi bi-moon-stars"></i>
+                <span class="d-none d-md-inline"
+                  data-i18n="nav.theme">Theme</span>
+              </span>
+            </button>
+
+            <a class="btn btn-sm btn-accent d-none d-lg-inline-flex"
+              href="#contact" data-i18n="nav.quote">Get a Quote</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero-section position-relative overflow-hidden">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+      </div>
+
+      <div class="container position-relative">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="eyebrow text-uppercase letter-wide mb-3 reveal"
+              data-reveal>
+              <i class="bi bi-shield-check me-2"></i><span
+                data-i18n="hero.eyebrow">Trusted ALansary Partner</span>
+            </div>
+            <h1 class="display-5 fw-bold lh-sm mb-3 reveal" data-reveal>
+              <span data-i18n="hero.title">Engineering the Future of
+                Industry</span>
+            </h1>
+            <p class="lead text-muted mb-4 reveal" data-reveal>
+              <span data-i18n="hero.subtitle">
+                High-performance solutions for manufacturing, energy, and
+                construction—delivered with safety, precision, and speed.
+              </span>
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 reveal" data-reveal>
+              <a class="btn btn-accent btn-lg" href="#projects">
+                <span data-i18n="hero.ctaPrimary">Explore Projects</span>
+                <i class="bi bi-arrow-right-short icon-dir ms-1"></i>
+              </a>
+              <a class="btn btn-outline-secondary btn-lg btn-ghost"
+                href="#services">
+                <span data-i18n="hero.ctaSecondary">Our Services</span>
+              </a>
+            </div>
+
+            <!-- Quick stats -->
+            <div class="row g-3 mt-4">
+              <div class="col-6 col-md-4 reveal" data-reveal>
+                <div class="stat-card">
+                  <div class="stat-value">15+</div>
+                  <div class="stat-label" data-i18n="hero.stat1">Years
+                    Experience</div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 reveal" data-reveal>
+                <div class="stat-card">
+                  <div class="stat-value">120+</div>
+                  <div class="stat-label" data-i18n="hero.stat2">Projects
+                    Delivered</div>
+                </div>
+              </div>
+              <div class="col-6 col-md-4 reveal" data-reveal>
+                <div class="stat-card">
+                  <div class="stat-value">24/7</div>
+                  <div class="stat-label" data-i18n="hero.stat3">Operational
+                    Support</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-card reveal" data-reveal>
+              <div class="hero-card-top">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="small text-muted"
+                  data-i18n="hero.panelTitle">Operations Snapshot</div>
+              </div>
+              <div class="hero-card-body">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <div class="mini-kpi">
+                      <div class="mini-kpi-icon"><i
+                          class="bi bi-activity"></i></div>
+                      <div>
+                        <div class="mini-kpi-title"
+                          data-i18n="hero.kpi1.title">Quality Assurance</div>
+                        <div class="mini-kpi-sub text-muted"
+                          data-i18n="hero.kpi1.sub">ISO-driven processes &
+                          inspections</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="mini-kpi">
+                      <div class="mini-kpi-icon"><i
+                          class="bi bi-lightning-charge"></i></div>
+                      <div>
+                        <div class="mini-kpi-title"
+                          data-i18n="hero.kpi2.title">Efficiency at Scale</div>
+                        <div class="mini-kpi-sub text-muted"
+                          data-i18n="hero.kpi2.sub">Lean delivery with
+                          measurable KPIs</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="mini-kpi">
+                      <div class="mini-kpi-icon"><i
+                          class="bi bi-shield-lock"></i></div>
+                      <div>
+                        <div class="mini-kpi-title"
+                          data-i18n="hero.kpi3.title">Safety First</div>
+                        <div class="mini-kpi-sub text-muted"
+                          data-i18n="hero.kpi3.sub">Compliance, training, and
+                          audits</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4 p-3 rounded-4 panel-soft">
+                  <div
+                    class="d-flex align-items-center justify-content-between gap-2 flex-wrap">
+                    <div>
+                      <div class="fw-semibold" data-i18n="hero.badgeTitle">Need
+                        a custom ALansary plan?</div>
+                      <div class="text-muted small" data-i18n="hero.badgeSub">We
+                        respond within one business day.</div>
+                    </div>
+                    <a class="btn btn-sm btn-accent" href="#contact"
+                      data-i18n="hero.badgeCta">Contact Sales</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to About">
+        <span class="mouse"></span>
+        <span class="small text-muted" data-i18n="hero.scroll">Scroll</span>
+      </a>
+    </header>
+
+    <!-- About preview -->
+    <section id="about" class="section-pad">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="section-head reveal" data-reveal>
+              <div class="section-kicker" data-i18n="about.kicker">About
+                Us</div>
+              <h2 class="h1 fw-bold mb-3" data-i18n="about.title">ALansary
+                expertise with a modern edge</h2>
+              <p class="text-muted mb-4" data-i18n="about.body">
+                We help organizations modernize ALansary
+                operations—engineering, maintenance, and execution with strict
+                safety and performance standards.
+              </p>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-md-6 reveal" data-reveal>
+                <div class="feature-card h-100">
+                  <div class="feature-icon"><i class="bi bi-award"></i></div>
+                  <div class="fw-semibold mb-1"
+                    data-i18n="about.f1.title">Certified Quality</div>
+                  <div class="text-muted small"
+                    data-i18n="about.f1.body">Documented processes and
+                    compliance-ready deliverables.</div>
+                </div>
+              </div>
+              <div class="col-md-6 reveal" data-reveal>
+                <div class="feature-card h-100">
+                  <div class="feature-icon"><i class="bi bi-people"></i></div>
+                  <div class="fw-semibold mb-1"
+                    data-i18n="about.f2.title">Expert Team</div>
+                  <div class="text-muted small"
+                    data-i18n="about.f2.body">Engineers, site managers, and
+                    safety specialists.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 reveal" data-reveal>
+              <div class="pill-row">
+                <span class="pill"><i class="bi bi-check2-circle"></i><span
+                    data-i18n="about.p1">Risk-managed delivery</span></span>
+                <span class="pill"><i class="bi bi-check2-circle"></i><span
+                    data-i18n="about.p2">Transparent reporting</span></span>
+                <span class="pill"><i class="bi bi-check2-circle"></i><span
+                    data-i18n="about.p3">On-time milestones</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="about-media reveal" data-reveal>
+              <div class="about-photo">
+                <img src="assets/img/industrial-1.svg" alt="ALansary site"
+                  loading="lazy" />
+              </div>
+              <div class="about-badge">
+                <div class="about-badge-icon"><i
+                    class="bi bi-geo-alt"></i></div>
+                <div>
+                  <div class="fw-semibold"
+                    data-i18n="about.badge.title">Multi-site operations</div>
+                  <div class="small text-muted"
+                    data-i18n="about.badge.sub">Serving clients across the
+                    region</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vision & Mission -->
+        <div class="row g-4 mt-5">
+          <div class="col-lg-6 reveal" data-reveal>
+            <div class="panel p-4 p-md-5 h-100">
+              <div class="panel-icon"><i class="bi bi-bullseye"></i></div>
+              <h3 class="h4 fw-bold" data-i18n="vm.visionTitle">Vision</h3>
+              <p class="text-muted mb-0" data-i18n="vm.visionBody">
+                To be the most reliable ALansary partner—driving safe,
+                efficient, and sustainable operations.
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal" data-reveal>
+            <div class="panel p-4 p-md-5 h-100">
+              <div class="panel-icon"><i class="bi bi-compass"></i></div>
+              <h3 class="h4 fw-bold" data-i18n="vm.missionTitle">Mission</h3>
+              <p class="text-muted mb-0" data-i18n="vm.missionBody">
+                Deliver engineering and execution excellence with measurable
+                outcomes, strong governance, and client trust.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team -->
+        <div class="mt-5">
+          <div
+            class="d-flex align-items-end justify-content-between gap-3 flex-wrap reveal"
+            data-reveal>
+            <div>
+              <div class="section-kicker"
+                data-i18n="team.kicker">Leadership</div>
+              <h2 class="h3 fw-bold mb-0" data-i18n="team.title">Meet the
+                team</h2>
+            </div>
+            <a class="btn btn-outline-secondary btn-ghost" href="#contact">
+              <span data-i18n="team.cta">Work with us</span>
+              <i class="bi bi-arrow-right-short icon-dir ms-1"></i>
+            </a>
+          </div>
+
+          <div class="row g-3 mt-2">
+            <div class="col-md-4 reveal" data-reveal>
+              <div class="team-card">
+                <img
+                  src="assets/img/industrial-1.svg"
+                  alt="CEO"
+                  loading="lazy" />
+                <div class="team-meta">
+                  <div class="fw-semibold" data-i18n="team.m1.name">Omar
+                    Hassan</div>
+                  <div class="text-muted small" data-i18n="team.m1.role">Chief
+                    Executive Officer</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 reveal" data-reveal>
+              <div class="team-card">
+                <img
+                  src="assets/img/industrial-2.svg"
+                  alt="Operations Director"
+                  loading="lazy" />
+                <div class="team-meta">
+                  <div class="fw-semibold" data-i18n="team.m2.name">Sara
+                    Khaled</div>
+                  <div class="text-muted small"
+                    data-i18n="team.m2.role">Operations Director</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 reveal" data-reveal>
+              <div class="team-card">
+                <img
+                  src="assets/img/industrial-3.svg"
+                  alt="Head of Engineering"
+                  loading="lazy" />
+                <div class="team-meta">
+                  <div class="fw-semibold" data-i18n="team.m3.name">Youssef
+                    Adel</div>
+                  <div class="text-muted small" data-i18n="team.m3.role">Head of
+                    Engineering</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-pad section-alt">
+      <div class="container">
+        <div class="section-head text-center reveal" data-reveal>
+          <div class="section-kicker" data-i18n="services.kicker">Services</div>
+          <h2 class="h1 fw-bold mb-3" data-i18n="services.title">Solutions built
+            for real-world operations</h2>
+          <p class="text-muted mx-auto" style="max-width: 60ch"
+            data-i18n="services.subtitle">
+            From engineering to execution, we deliver ALansary services with
+            premium quality, safety, and governance.
+          </p>
+        </div>
+
+        <div class="row g-3 mt-4">
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="service-card h-100">
+              <div class="service-icon"><i class="bi bi-diagram-3"></i></div>
+              <h3 class="h5 fw-bold" data-i18n="services.s1.title">ALansary
+                Engineering</h3>
+              <p class="text-muted mb-0" data-i18n="services.s1.body">Design,
+                optimization, and technical documentation for complex
+                systems.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="service-card h-100">
+              <div class="service-icon"><i class="bi bi-tools"></i></div>
+              <h3 class="h5 fw-bold" data-i18n="services.s2.title">Maintenance &
+                Reliability</h3>
+              <p class="text-muted mb-0" data-i18n="services.s2.body">Preventive
+                programs, inspections, and rapid-response troubleshooting.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="service-card h-100">
+              <div class="service-icon"><i class="bi bi-ev-station"></i></div>
+              <h3 class="h5 fw-bold" data-i18n="services.s3.title">Energy &
+                Utilities</h3>
+              <p class="text-muted mb-0" data-i18n="services.s3.body">Power
+                systems, efficiency upgrades, and compliance-focused
+                execution.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="service-card h-100">
+              <div class="service-icon"><i class="bi bi-building"></i></div>
+              <h3 class="h5 fw-bold" data-i18n="services.s4.title">Construction
+                Support</h3>
+              <p class="text-muted mb-0" data-i18n="services.s4.body">Site
+                supervision, planning, HSE systems, and quality control.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="service-card h-100">
+              <div class="service-icon"><i class="bi bi-shield-check"></i></div>
+              <h3 class="h5 fw-bold" data-i18n="services.s5.title">Safety &
+                Compliance</h3>
+              <p class="text-muted mb-0" data-i18n="services.s5.body">Audits,
+                training, and governance aligned with international
+                standards.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="service-card h-100">
+              <div class="service-icon"><i
+                  class="bi bi-bar-chart-line"></i></div>
+              <h3 class="h5 fw-bold" data-i18n="services.s6.title">Performance
+                Analytics</h3>
+              <p class="text-muted mb-0"
+                data-i18n="services.s6.body">Dashboards, KPIs, and insights to
+                reduce downtime and cost.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects preview -->
+    <section id="projects" class="section-pad">
+      <div class="container">
+        <div
+          class="d-flex align-items-end justify-content-between gap-3 flex-wrap reveal"
+          data-reveal>
+          <div>
+            <div class="section-kicker"
+              data-i18n="projects.kicker">Projects</div>
+            <h2 class="h1 fw-bold mb-2" data-i18n="projects.title">Selected
+              work</h2>
+            <p class="text-muted mb-0" data-i18n="projects.subtitle">A portfolio
+              of ALansary delivery across sectors.</p>
+          </div>
+          <a class="btn btn-outline-secondary btn-ghost" href="#contact">
+            <span data-i18n="projects.cta">Request case study</span>
+            <i class="bi bi-arrow-right-short icon-dir ms-1"></i>
+          </a>
+        </div>
+
+        <div class="row g-3 mt-4">
+          <!-- Portfolio grid -->
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="project-card" href="#contact" aria-label="Project 1">
+              <img src="assets/img/industrial-2.svg" alt="Project"
+                loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-tag"
+                  data-i18n="projects.p1.tag">Manufacturing</div>
+                <div class="project-title" data-i18n="projects.p1.title">Plant
+                  reliability upgrade</div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="project-card" href="#contact" aria-label="Project 2">
+              <img src="assets/img/industrial-1.svg" alt="Project"
+                loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-tag"
+                  data-i18n="projects.p2.tag">Energy</div>
+                <div class="project-title"
+                  data-i18n="projects.p2.title">Substation modernization</div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="project-card" href="#contact" aria-label="Project 3">
+              <img src="assets/img/industrial-3.svg" alt="Project"
+                loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-tag"
+                  data-i18n="projects.p3.tag">Construction</div>
+                <div class="project-title"
+                  data-i18n="projects.p3.title">ALansary facility
+                  build-out</div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="project-card" href="#contact" aria-label="Project 4">
+              <img src="assets/img/industrial-2.svg" alt="Project"
+                loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-tag"
+                  data-i18n="projects.p4.tag">Logistics</div>
+                <div class="project-title"
+                  data-i18n="projects.p4.title">Warehouse automation
+                  support</div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="project-card" href="#contact" aria-label="Project 5">
+              <img src="assets/img/industrial-3.svg" alt="Project"
+                loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-tag" data-i18n="projects.p5.tag">Oil &
+                  Gas</div>
+                <div class="project-title"
+                  data-i18n="projects.p5.title">Turnaround planning</div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="project-card" href="#contact" aria-label="Project 6">
+              <img src="assets/img/industrial-1.svg" alt="Project"
+                loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-tag"
+                  data-i18n="projects.p6.tag">Utilities</div>
+                <div class="project-title" data-i18n="projects.p6.title">Asset
+                  integrity program</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALansary Videos -->
+    <section id="videos" class="section-pad section-alt">
+      <div class="container">
+        <div
+          class="d-flex align-items-end justify-content-between gap-3 flex-wrap reveal"
+          data-reveal>
+          <div>
+            <div class="section-kicker"
+              data-i18n="home.videos.kicker">ALansary Media</div>
+            <h2 class="h1 fw-bold mb-2" data-i18n="home.videos.title">ALansary
+              videos</h2>
+            <p class="text-muted mb-0" data-i18n="home.videos.subtitle">Safety,
+              operations, and execution highlights.</p>
+          </div>
+          <a class="btn btn-outline-secondary btn-ghost"
+            href="pages/media/videos.html" data-i18n="home.videos.cta">View all
+            videos</a>
+        </div>
+
+        <div class="row g-3 mt-4">
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a
+              class="service-card media-thumb tilt-wrap text-decoration-none d-block"
+              href="pages/media/videos.html">
+              <div class="tilt-card" data-tilt="10">
+                <img src="assets/img/industrial-1.svg" alt="ALansary video"
+                  loading="lazy" />
+                <div class="play-badge">
+                  <div class="tilt-pop">
+                    <div class="fw-semibold">Plant walkthrough</div>
+                    <div class="small text-white-50">Operations overview</div>
+                  </div>
+                  <span class="btn-play"><i
+                      class="bi bi-play-fill fs-4"></i></span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a
+              class="service-card media-thumb tilt-wrap text-decoration-none d-block"
+              href="pages/media/videos.html">
+              <div class="tilt-card" data-tilt="10">
+                <img src="assets/img/industrial-2.svg"
+                  alt="ALansary safety video" loading="lazy" />
+                <div class="play-badge">
+                  <div class="tilt-pop">
+                    <div class="fw-semibold">Safety briefing</div>
+                    <div class="small text-white-50">HSE culture</div>
+                  </div>
+                  <span class="btn-play"><i
+                      class="bi bi-play-fill fs-4"></i></span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a
+              class="service-card media-thumb tilt-wrap text-decoration-none d-block"
+              href="pages/media/videos.html">
+              <div class="tilt-card" data-tilt="10">
+                <img src="assets/img/industrial-3.svg"
+                  alt="ALansary execution video" loading="lazy" />
+                <div class="play-badge">
+                  <div class="tilt-pop">
+                    <div class="fw-semibold">Execution highlights</div>
+                    <div class="small text-white-50">Field delivery</div>
+                  </div>
+                  <span class="btn-play"><i
+                      class="bi bi-play-fill fs-4"></i></span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section-pad">
+      <div class="container">
+        <div
+          class="d-flex align-items-end justify-content-between gap-3 flex-wrap reveal"
+          data-reveal>
+          <div>
+            <div class="section-kicker"
+              data-i18n="home.gallery.kicker">Gallery</div>
+            <h2 class="h1 fw-bold mb-2" data-i18n="home.gallery.title">Photo
+              showcase</h2>
+            <p class="text-muted mb-0" data-i18n="home.gallery.subtitle">Sites,
+              equipment, and delivery moments.</p>
+          </div>
+          <a class="btn btn-outline-secondary btn-ghost"
+            href="pages/gallery/index.html" data-i18n="home.gallery.cta">Open
+            gallery</a>
+        </div>
+
+        <div class="row g-3 mt-4">
+          <div class="col-6 col-md-4 reveal" data-reveal>
+            <div class="gallery-tile tilt-wrap"
+              data-gallery-src="assets/img/industrial-2.svg"
+              data-gallery-alt="ALansary project">
+              <div class="tilt-card" data-tilt="8"><img
+                  src="assets/img/industrial-2.svg" alt="Gallery"
+                  loading="lazy" /></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 reveal" data-reveal>
+            <div class="gallery-tile tilt-wrap"
+              data-gallery-src="assets/img/industrial-3.svg"
+              data-gallery-alt="ALansary equipment">
+              <div class="tilt-card" data-tilt="8"><img
+                  src="assets/img/industrial-3.svg" alt="Gallery"
+                  loading="lazy" /></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 reveal" data-reveal>
+            <div class="gallery-tile tilt-wrap"
+              data-gallery-src="assets/img/industrial-1.svg"
+              data-gallery-alt="ALansary operations">
+              <div class="tilt-card" data-tilt="8"><img
+                  src="assets/img/industrial-1.svg" alt="Gallery"
+                  loading="lazy" /></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 reveal" data-reveal>
+            <div class="gallery-tile tilt-wrap"
+              data-gallery-src="assets/img/industrial-2.svg"
+              data-gallery-alt="Safety">
+              <div class="tilt-card" data-tilt="8"><img
+                  src="assets/img/industrial-2.svg" alt="Gallery"
+                  loading="lazy" /></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 reveal" data-reveal>
+            <div class="gallery-tile tilt-wrap"
+              data-gallery-src="assets/img/industrial-3.svg"
+              data-gallery-alt="Engineering">
+              <div class="tilt-card" data-tilt="8"><img
+                  src="assets/img/industrial-3.svg" alt="Gallery"
+                  loading="lazy" /></div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 reveal" data-reveal>
+            <div class="gallery-tile tilt-wrap"
+              data-gallery-src="assets/img/industrial-1.svg"
+              data-gallery-alt="Logistics">
+              <div class="tilt-card" data-tilt="8"><img
+                  src="assets/img/industrial-1.svg" alt="Gallery"
+                  loading="lazy" /></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="section-pad section-alt">
+      <div class="container">
+        <div
+          class="d-flex align-items-end justify-content-between gap-3 flex-wrap reveal"
+          data-reveal>
+          <div>
+            <div class="section-kicker"
+              data-i18n="home.products.kicker">Products</div>
+            <h2 class="h1 fw-bold mb-2"
+              data-i18n="home.products.title">ALansary products</h2>
+            <p class="text-muted mb-0"
+              data-i18n="home.products.subtitle">Catalog-ready cards with detail
+              pages.</p>
+          </div>
+          <a class="btn btn-outline-secondary btn-ghost"
+            href="pages/products/index.html"
+            data-i18n="home.products.cta">Browse products</a>
+        </div>
+
+        <div class="row g-3 mt-4">
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="product-card tilt-wrap d-block"
+              href="pages/products/product-1.html">
+              <div class="tilt-card" data-tilt="10">
+                <img src="assets/img/industrial-3.svg" alt="Product"
+                  loading="lazy" />
+                <div class="product-body">
+                  <div
+                    class="d-flex align-items-center justify-content-between gap-2">
+                    <div class="fw-bold">Smart Control Panel</div>
+                    <span class="badge badge-soft rounded-pill">IP65</span>
+                  </div>
+                  <div class="text-muted small mt-1">ALansary-grade monitoring
+                    & control.</div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="product-card tilt-wrap d-block"
+              href="pages/products/product-2.html">
+              <div class="tilt-card" data-tilt="10">
+                <img src="assets/img/industrial-2.svg" alt="Product"
+                  loading="lazy" />
+                <div class="product-body">
+                  <div
+                    class="d-flex align-items-center justify-content-between gap-2">
+                    <div class="fw-bold">Safety Sensor Kit</div>
+                    <span class="badge badge-soft rounded-pill">SIL2</span>
+                  </div>
+                  <div class="text-muted small mt-1">Fast installation with
+                    reliable triggers.</div>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <a class="product-card tilt-wrap d-block"
+              href="pages/products/product-3.html">
+              <div class="tilt-card" data-tilt="10">
+                <img src="assets/img/industrial-1.svg" alt="Product"
+                  loading="lazy" />
+                <div class="product-body">
+                  <div
+                    class="d-flex align-items-center justify-content-between gap-2">
+                    <div class="fw-bold">Asset Tag System</div>
+                    <span class="badge badge-soft rounded-pill">QR/NFC</span>
+                  </div>
+                  <div class="text-muted small mt-1">Track assets, inspections,
+                    and maintenance history.</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-pad section-alt">
+      <div class="container">
+        <div class="section-head text-center reveal" data-reveal>
+          <div class="section-kicker"
+            data-i18n="testimonials.kicker">Testimonials</div>
+          <h2 class="h1 fw-bold mb-3" data-i18n="testimonials.title">Trusted by
+            operations leaders</h2>
+          <p class="text-muted mx-auto" style="max-width: 60ch"
+            data-i18n="testimonials.subtitle">
+            Premium delivery is measured by outcomes, not promises.
+          </p>
+        </div>
+
+        <div class="row g-3 mt-4">
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="quote-card h-100">
+              <div class="quote-stars text-accent">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                  class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                  class="bi bi-star-fill"></i>
+              </div>
+              <p class="mb-3" data-i18n="testimonials.t1.body">
+                “Clear planning, strong safety culture, and excellent
+                coordination. They delivered on time with zero surprises.”
+              </p>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar"><i class="bi bi-person-fill"></i></div>
+                <div>
+                  <div class="fw-semibold"
+                    data-i18n="testimonials.t1.name">Maintenance Manager</div>
+                  <div class="text-muted small"
+                    data-i18n="testimonials.t1.company">Regional
+                    Manufacturing</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="quote-card h-100">
+              <div class="quote-stars text-accent">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                  class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                  class="bi bi-star-fill"></i>
+              </div>
+              <p class="mb-3" data-i18n="testimonials.t2.body">
+                “Professional reporting and measurable KPIs. Our downtime
+                dropped significantly after their reliability program.”
+              </p>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar"><i class="bi bi-person-fill"></i></div>
+                <div>
+                  <div class="fw-semibold"
+                    data-i18n="testimonials.t2.name">Operations Director</div>
+                  <div class="text-muted small"
+                    data-i18n="testimonials.t2.company">Energy & Utilities</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal" data-reveal>
+            <div class="quote-card h-100">
+              <div class="quote-stars text-accent">
+                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                  class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                  class="bi bi-star-fill"></i>
+              </div>
+              <p class="mb-3" data-i18n="testimonials.t3.body">
+                “Strong site supervision with a premium finish. Communication
+                was fast and decisions were documented.”
+              </p>
+              <div class="d-flex align-items-center gap-3">
+                <div class="avatar"><i class="bi bi-person-fill"></i></div>
+                <div>
+                  <div class="fw-semibold"
+                    data-i18n="testimonials.t3.name">Project Lead</div>
+                  <div class="text-muted small"
+                    data-i18n="testimonials.t3.company">ALansary
+                    Construction</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-pad">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6 reveal" data-reveal>
+            <div class="section-head">
+              <div class="section-kicker"
+                data-i18n="contact.kicker">Contact</div>
+              <h2 class="h1 fw-bold mb-3" data-i18n="contact.title">Let’s build
+                something reliable</h2>
+              <p class="text-muted mb-4" data-i18n="contact.subtitle">
+                Send us a message. We’ll reply within one business day with next
+                steps.
+              </p>
+            </div>
+
+            <form class="form-card" id="contactForm" novalidate>
+              <!-- No backend: we validate and show a success toast in JS -->
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="name"
+                    data-i18n="contact.form.name">Name</label>
+                  <input class="form-control form-control-lg" id="name"
+                    name="name" type="text" required />
+                  <div class="invalid-feedback"
+                    data-i18n="contact.form.nameErr">Please enter your
+                    name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email"
+                    data-i18n="contact.form.email">Email</label>
+                  <input class="form-control form-control-lg" id="email"
+                    name="email" type="email" required />
+                  <div class="invalid-feedback"
+                    data-i18n="contact.form.emailErr">Please enter a valid
+                    email.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message"
+                    data-i18n="contact.form.message">Message</label>
+                  <textarea class="form-control form-control-lg" id="message"
+                    name="message" rows="5" required></textarea>
+                  <div class="invalid-feedback"
+                    data-i18n="contact.form.msgErr">Please write a short
+                    message.</div>
+                </div>
+                <div
+                  class="col-12 d-flex align-items-center justify-content-between gap-3 flex-wrap">
+                  <button class="btn btn-accent btn-lg" type="submit">
+                    <span data-i18n="contact.form.send">Send Message</span>
+                    <i class="bi bi-send ms-2"></i>
+                  </button>
+                  <div class="text-muted small">
+                    <i class="bi bi-lock me-1"></i><span
+                      data-i18n="contact.form.privacy">We respect your
+                      privacy.</span>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="col-lg-6 reveal" data-reveal>
+            <div class="map-card">
+              <!-- Google Maps embed (static). You can replace query later. -->
+              <iframe
+                title="Company location"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=New%20Cairo%2C%20Egypt&output=embed"></iframe>
+            </div>
+
+            <div class="row g-3 mt-3">
+              <div class="col-md-6">
+                <div class="info-card h-100">
+                  <div class="info-icon"><i class="bi bi-telephone"></i></div>
+                  <div class="fw-semibold"
+                    data-i18n="contact.info.phoneTitle">Phone</div>
+                  <div class="text-muted">+20 1025264662</div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="info-card h-100">
+                  <div class="info-icon"><i class="bi bi-envelope"></i></div>
+                  <div class="fw-semibold"
+                    data-i18n="contact.info.emailTitle">Email</div>
+                  <div class="text-muted">alansarymr344@gmail.com</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="info-card h-100">
+                  <div class="info-icon"><i class="bi bi-geo-alt"></i></div>
+                  <div class="fw-semibold"
+                    data-i18n="contact.info.addressTitle">Address</div>
+                  <div class="text-muted"
+                    data-i18n="contact.info.addressBody">New Cairo, Cairo
+                    Governorate, Egypt</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span
+                class="brand-mark d-inline-flex align-items-center justify-content-center">
+                <i class="bi bi-gear-fill"></i>
+              </span>
+              <span class="fw-semibold">ALansary<span
+                  class="text-accent">Pro</span></span>
+            </div>
+            <p class="text-muted mb-3" data-i18n="footer.blurb">
+              Premium ALansary services with modern execution, transparent
+              reporting, and safety-first governance.
+            </p>
+            <div class="d-flex gap-2">
+              <a class="social" href="#" aria-label="LinkedIn"><i
+                  class="bi bi-linkedin"></i></a>
+              <a class="social" href="#" aria-label="Twitter"><i
+                  class="bi bi-twitter-x"></i></a>
+              <a class="social" href="#" aria-label="YouTube"><i
+                  class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-2">
+            <div class="footer-title" data-i18n="footer.links">Links</div>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#about" data-i18n="nav.about">About</a></li>
+              <li><a href="#services" data-i18n="nav.services">Services</a></li>
+              <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+              <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-2">
+            <div class="footer-title" data-i18n="footer.services">Services</div>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#services" data-i18n="services.s1.title">ALansary
+                  Engineering</a></li>
+              <li><a href="#services"
+                  data-i18n="services.s2.title">Maintenance</a></li>
+              <li><a href="#services"
+                  data-i18n="services.s5.title">Safety</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <div class="footer-title"
+              data-i18n="footer.newsletter">Newsletter</div>
+            <p class="text-muted small mb-2"
+              data-i18n="footer.newsletterBody">Monthly insights—no spam.</p>
+            <div class="input-group">
+              <input class="form-control" type="email"
+                placeholder="name@email.com" aria-label="Email" />
+              <button class="btn btn-accent" type="button"
+                data-i18n="footer.subscribe">Subscribe</button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="footer-bottom mt-4 pt-3 border-top border-white border-opacity-10 d-flex justify-content-between flex-wrap gap-2">
+          <div class="text-muted small">
+            © <span id="year"></span> <span
+              data-i18n="footer.rights">ALansaryPro. All rights
+              reserved.</span>
+          </div>
+          <div class="text-muted small">
+            <span data-i18n="footer.made">Built with Bootstrap.</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Gallery Lightbox Modal -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-body p-0 position-relative">
+            <button type="button"
+              class="btn btn-sm btn-outline-light position-absolute top-0 end-0 m-3"
+              data-bs-dismiss="modal" aria-label="Close">
+              <i class="bi bi-x-lg"></i>
+            </button>
+            <img id="galleryModalImg"
+              class="w-100 rounded-4 border border-white border-opacity-10"
+              alt="Gallery image" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast (no backend: used for contact form success) -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="liveToast" class="toast align-items-center text-bg-dark border-0"
+        role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="d-flex">
+          <div class="toast-body" data-i18n="toast.sent">Message sent! We’ll
+            contact you soon.</div>
+          <button type="button" class="btn-close btn-close-white me-2 m-auto"
+            data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
